@@ -1,0 +1,33 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/.vscode/**": true,
+        "**/.idea/**": true
+    },
+    "editor.bracketPairColorization.enabled": true,
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#FFB300",
+        "titleBar.inactiveBackground": "#FFB300",
+        "titleBar.activeForeground": "#000000",
+        "titleBar.inactiveForeground": "#000000",
+        "statusBar.background": "#FFB300",
+        "statusBar.foreground": "#000000",
+        "activityBar.background": "#FFB300",
+        "activityBar.foreground": "#000000",
+        "activityBarBadge.background": "#000000",
+        "activityBarBadge.foreground": "#FFB300",
+        "editorBracketHighlight.foreground1": "#E53935",
+        "editorBracketHighlight.foreground2": "#8E24AA",
+        "editorBracketHighlight.foreground3": "#3949AB",
+        "editorBracketHighlight.foreground4": "#1E88E5",
+        "editorBracketHighlight.foreground5": "#43A047",
+        "editorBracketHighlight.foreground6": "#FDD835",
+        "editorBracketHighlight.unexpectedBracket.foreground": "#ff4d4f"
+    },
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "editor.guides.bracketPairs": "active"
+}
