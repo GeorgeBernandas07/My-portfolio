@@ -1,6 +1,3 @@
-# My-portfolio
-personal portfolio website showcasing my projects, technical skills, and work experience. Built with HTML, CSS, and JavaScript.
-<<<<<<< HEAD
 
 # Personal Portfolio Website
 
@@ -18,5 +15,5 @@ A responsive personal portfolio website designed and developed to showcase my pr
 - JavaScript
 
 ## Live Demo
-Check out the live site here: https://GeorgeBernandas07.github.io/portfolio
+Check out the live site here: https://georgebernandas07.github.io/My-portfolio
 =======
